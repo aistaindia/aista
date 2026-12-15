@@ -1,5 +1,5 @@
-id,date,category,title,description,url,status,published
-info-001,2026-01-01,Information,Official notices will be published here,"Approved circulars, conference announcements, programme notices and membership updates will appear here when released by the Association.",#notice-board,information,true
-info-002,2025-01-01,Conference,Conference archive: 1956–2025,"The website preserves the supplied historical record of 53 conferences held from 1956 through 2025.",#conferences,archive,true
-info-003,2026-01-01,Activities,Science education programmes,"Science Day, teacher forums, lectures, competitions and outreach activities can be published here as official reports are approved.",#activities,information,true
-info-004,2026-01-01,Membership,Membership updates,"Membership forms, fees and digital registration instructions will be published after Association approval.",#membership,information,true
+id,date,type,title,summary,linkTarget,official
+54th-conference-photo-gallery-2026,12–13 December 2026,Conference Highlights,54th Conference – Photo Gallery & Event Report,"The 54th All India Science Teachers Conference and National Science Seminar has concluded at V.V. Giri University, Daraundha, Siwan, Bihar. Explore the conference photographs and download the event photo report. Focal theme: Emerging Trends in Artificial Intelligence (AI).",#news-events,true
+membership-info,Current,Membership,Membership enrolment information,Membership categories and applicable fees are available in the membership section.,#membership,false
+committee-review,Current,Association,National Managing Committee,Meet the office bearers and members guiding the work of The Association of Science Teachers.,#committee,false
+archive-update,Current,Website,Association archive,"Conference history, activities, publications and gallery material are being organised for the website.",#conferences,false

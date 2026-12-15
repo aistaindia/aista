@@ -1,26 +1,14 @@
 [
   {
-    "id": "54th-conference-national-science-seminar-2026",
+    "id": "54th-conference-photo-gallery-2026",
     "date": "12–13 December 2026",
-    "title": "54th All India Science Teachers' Conference & National Science Seminar",
-    "summary": "Updated official invitation for the 54th All India Science Teachers’ Conference and National Science Seminar, jointly announced by The Association of Science Teachers and All India Science Teachers’ Association (AISTA), on 12–13 December 2026 at V. V. Giri University, Chintamanpur, Daraundha, Siwan, Bihar – 841404. Focal theme: Emerging Trends in Artificial Intelligence (A.I.). Open or download the updated invitation for venue, accommodation, delegate fees, schedule, travel and contact details.",
-    "type": "Official Conference Notice",
+    "title": "54th Conference – Photo Gallery & Event Report",
+    "summary": "The 54th All India Science Teachers Conference and National Science Seminar has concluded at V.V. Giri University, Daraundha, Siwan, Bihar. Explore the conference photographs and download the event photo report. Focal theme: Emerging Trends in Artificial Intelligence (AI).",
+    "type": "Conference Highlights",
     "official": true,
-    "linkTarget": "#notices",
-    "pdfUrl": "assets/notices/54th-conference-invitation-dec-2026.pdf",
-    "cta": "View / Download Invitation ↓",
-    "newUntil": "2026-11-29"
-  },
-  {
-    "id": "conference-v-v-giri-university-2026",
-    "date": "12–13 December 2026",
-    "title": "Upcoming Conference at V. V. Giri University",
-    "summary": "The next conference of The Association of Science Teachers will be held on 12 and 13 December 2026 at V. V. Giri University, Daraundha, Siwan, Bihar. Further programme and participation details will be announced by the Association.",
-    "type": "Conference",
-    "official": true,
-    "linkTarget": "#conferences",
-    "pdfUrl": "",
-    "cta": "View Conferences →"
+    "linkTarget": "#news-events",
+    "pdfUrl": "assets/54th-conference-2026-photo-report.pdf",
+    "cta": "View Photo Gallery & Report →"
   },
   {
     "id": "membership-info",
