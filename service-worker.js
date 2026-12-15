@@ -1,10 +1,20 @@
-const CACHE_NAME = 'ast-pwa-v1.8.22';
+const CACHE_NAME = 'ast-pwa-v1.8.24';
 const CORE_FILES = [
   './', './index.html', './style.css', './script.js', './manifest.webmanifest',
   './assets/pwa/icon-192.png', './assets/pwa/icon-512.png', './assets/pwa/icon-maskable-512.png',
   './assets/logo-latest.jpg', './assets/conference-audience.jpg', './assets/conference-speaker.jpg',
   './assets/conference-ceremony.jpg', './assets/conference-stage.jpg', './assets/conference-delegates.jpg',
-  './assets/conference-hall.jpg'
+  './assets/conference-hall.jpg',
+  './assets/conference-2026-54th-01.jpg',
+  './assets/conference-2026-54th-02.jpg',
+  './assets/conference-2026-54th-03.jpg',
+  './assets/conference-2026-54th-04.jpg',
+  './assets/conference-2026-54th-05.jpg',
+  './assets/conference-2026-54th-06.jpg',
+  './assets/conference-2026-54th-07.jpg',
+  './assets/conference-2026-54th-08.jpg',
+  './assets/conference-2026-54th-09.jpg',
+  './assets/conference-2026-54th-10.jpg'
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(CORE_FILES)).then(() => self.skipWaiting()));

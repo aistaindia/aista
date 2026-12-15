@@ -148,3 +148,13 @@ The Notices & Announcements panel is explicitly anchored to the far-right side o
 - Added a matching JPG copy under `assets/notices/`.
 - Existing invitation download links continue to use the same PDF path; no membership/backend settings were changed.
 \n\n## V1.8.21 update\n- Expanded permanent address field for easier entry on mobile and desktop.\n- Corrected year-wise 2024 and 2019 conference photo assignments; retained 2015 and undated historical archives.\n- Enabled larger photo viewing and direct download for every gallery year.\n- Added 2024 and 2019 conference group photographs to the existing homepage slideshow without removing selected slides.\n- Updated footer copyright wording.\n
+
+## 54th Conference (12–13 December 2026)
+The News & Events feature has been updated with the 54th All India Science Teachers Conference and National Science Seminar, including its focal theme, venue, lead photograph, ten-photo gallery and downloadable photo report PDF. The gallery is linked from the main navigation. A suggested social-media caption is included in `docs/54th_Conference_2026_Social_Media_Caption.txt`.
+
+
+## V1.8.24 — 54th Conference completed-event update
+- Removed the completed conference invitation from the moving announcement and notice feed.
+- Added the 2026 54th Conference milestone to the journey timeline and conference archive.
+- Promoted the completed Siwan conference photo gallery and PDF report in Notices & Announcements.
+- Added all ten 2026 conference photographs to the existing hero slideshow.
