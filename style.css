@@ -500,3 +500,31 @@ section[id]{scroll-margin-top:96px}
 .ast-install-app:hover{background:#123d33}
 .ast-install-app[hidden]{display:none!important}
 @media(max-width:850px){.ast-install-app{position:absolute;right:58px;top:19px;margin:0;padding:8px 11px;font-size:12px}.nav-inner{position:relative}}
+
+
+/* 54th Conference 2026 — News & Events feature */
+.conference-2026-feature{
+  margin: 0 0 42px;
+  padding: clamp(20px,3.5vw,38px);
+  border: 1px solid rgba(24,59,105,.14);
+  border-radius: 20px;
+  background: linear-gradient(145deg, #fff 0%, #f3f7fc 100%);
+  box-shadow: 0 12px 34px rgba(20,45,80,.08);
+}
+.conference-2026-feature h3{
+  color:#173b70;
+  font-size:clamp(1.35rem,2.4vw,2rem);
+  line-height:1.25;
+  margin:8px 0 12px;
+}
+.conference-2026-feature p{max-width:900px;line-height:1.7}
+.conference-2026-theme{color:#a5263d}
+.conference-2026-banner{margin:22px 0 18px;overflow:hidden;border-radius:14px;background:#e9eef5}
+.conference-2026-banner img{display:block;width:100%;max-height:520px;object-fit:cover;object-position:center 45%}
+.conference-2026-feature h4{color:#173b70;margin:24px 0 14px;font-size:1.15rem}
+.gallery-2026{margin-top:12px}
+.gallery-2026 img{cursor:zoom-in}
+@media(max-width:640px){
+ .conference-2026-feature{padding:18px;border-radius:14px}
+ .conference-2026-banner img{min-height:190px;max-height:300px}
+}
